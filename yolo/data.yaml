@@ -1,0 +1,10 @@
+path: C:/Users/euler456/Desktop/screw_yolo/dataset/mvtec_yolo
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: wood_screw
+  1: machine_screw
+  2: bolt
+  3: nut
